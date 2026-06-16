@@ -41,10 +41,7 @@ Start the interactive management menu:
 python main.py
 ```
 
----
-
-## 🛠️ Command-Line Arguments (Advanced Usage)
-You can manage the background scheduler daemon directly from the CLI without entering the interactive menu:
+only this command is enough . but for advance config for background daemon you can use the following commands:
 
 * **Check daemon status:**
   ```powershell
