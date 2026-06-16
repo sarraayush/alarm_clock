@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# LSP
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Project Specific Ignored Files
+scheduler.log
+scheduler.pid
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
